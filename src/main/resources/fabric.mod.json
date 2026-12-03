@@ -1,0 +1,23 @@
+{
+  "schemaVersion": 1,
+  "id": "pixyrespect",
+  "version": "${version}",
+  "name": "PIXY Respect Animations",
+  "description": "Three respect animations for players: Bow Down, Salute and Kneel. Synchronized in multiplayer.",
+  "authors": ["PIXY"],
+  "license": "MIT",
+  "environment": "*",
+  "entrypoints": {
+    "main": ["com.pixy.respect.PixyRespectMod"],
+    "client": ["com.pixy.respect.client.PixyRespectClient"]
+  },
+  "mixins": [
+    { "config": "pixyrespect.mixins.json", "environment": "client" }
+  ],
+  "depends": {
+    "fabricloader": ">=0.16.0",
+    "minecraft": "~1.21.1",
+    "java": ">=21",
+    "fabric-api": "*"
+  }
+}

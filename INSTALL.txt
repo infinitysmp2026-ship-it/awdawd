@@ -1,0 +1,3 @@
+Server + all clients: Fabric Loader 0.16+, Fabric API, MC 1.21.1, Java 21.
+Copy build/libs/pixy-respect-animations-1.0.0.jar into the mods folder of the server and of every client.
+Build from source: see README.md.
